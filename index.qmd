@@ -514,7 +514,11 @@ knitr::opts_chunk$set(fig.pos = "H", out.extra = "")
     <h3>Quant Finance with R</h3>
     <p>Open online books using R for applied quantitative finance.</p>
     <ul>
-      <li><a href="https://mlozanoqf.github.io/tutorial_arf/">Credit Risk Modeling with R (pre-print version)</a></li>
+      <li>
+        <strong>Credit Risk Modeling with R</strong><br>
+        <a href="https://mlozanoqf.github.io/tutorial_arf/">Read the online preprint</a><br>
+        <a href="https://www.routledge.com/Credit-Risk-Modeling-with-R-A-Step-by-Step-Guide-for-Business-Finance-and-Risk-Analysts/Lozano/p/book/9781041445944">CRC Press edition</a> &middot; Forthcoming May 2027 &middot; ISBN 9781041445944
+      </li>
       <li><a href="https://mlozanoqf.github.io/tutorial_emf/">Financial Econometrics with R</a></li>
       <li><a href="https://mlozanoqf.github.io/tutorial_if/">Option Pricing with R</a></li>
       <li><a href="https://mlozanoqf.github.io/tutorial_pmf/">Financial modeling with R</a></li>
