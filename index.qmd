@@ -529,8 +529,8 @@ knitr::opts_chunk$set(fig.pos = "H", out.extra = "")
     <h3>Tools and Projects</h3>
     <p>Interactive applications and open repositories for applied finance.</p>
     <ul>
-      <li><a href="https://mlozanoqf.shinyapps.io/opstr/" target="_blank" rel="noopener noreferrer">European options strategy analyzer</a></li>
-      <li><a href="https://mlozanoqf.shinyapps.io/pass/" target="_blank" rel="noopener noreferrer">Mini Crypto Miner</a></li>
+      <li><a href="https://mlozanoqf-opstr.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">European options strategy analyzer</a></li>
+      <li><a href="https://mlozanoqf-pass.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">Mini Crypto Miner</a></li>
       <li><a href="https://edgar-mlozanoqf.streamlit.app/" target="_blank" rel="noopener noreferrer">EDGAR Explorer</a></li>
     </ul>
   </article>
